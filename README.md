@@ -118,3 +118,5 @@ The project also provides a foundation for future work involving customer segmen
 Project Domain: Data Analytics | Retail | E-commerce
 
 Developed using:Python and Jupyter Notebook
+
+The original csv is put into a zip file since the dataset is huge and not able to upload into github
